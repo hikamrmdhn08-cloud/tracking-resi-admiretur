@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tracking Resi AdmiRetur",
+  title: "Tracking Resi AdminRetur",
   description: "Cek resi paket retur secara massal untuk tim AdmiRetur",
   icons: {
     icon: "/Renova.jpeg",

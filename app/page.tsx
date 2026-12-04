@@ -288,7 +288,7 @@ export default function Home() {
       `}</style>
 
       <h1 className="mb-2 text-center text-3xl font-bold text-pink-950">
-        Tracking Resi AdmiRetur{" "}
+        Tracking Resi AdminRetur{" "}
         <span className="mt-1 inline-block rounded-full bg-pink-200 px-3 py-0.5 text-sm font-semibold text-pink-900 align-middle">
           Batas {MAX_BULK} resi per proses
         </span>
